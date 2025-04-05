@@ -1,2 +1,2 @@
-## [🏠 Home](https://github.com/GabrielKuiawa/Outdated/wiki) 
-## [📋 Sobre o Outdated](#)
+# [🏠 Home](https://github.com/GabrielKuiawa/Outdated/wiki) 
+# [📋 Sobre o Outdated](#)
