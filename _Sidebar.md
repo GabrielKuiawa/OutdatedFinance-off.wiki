@@ -1,5 +1,5 @@
-### [🏠 Home](https://github.com/GabrielKuiawa/Outdated/wiki) 
+### [🏠 HOME](https://github.com/GabrielKuiawa/Outdated/wiki) 
 ---
-### [📋 Sobre o Outdated](#)
+### [📋 SOBRE O OUTDATED](#)
 ---
-### [👷‍♂️ Mantenedor](#)
+### [👷‍♂️ MANTENEDOR](#)
