@@ -15,8 +15,6 @@ O Outdated oferece uma série de funcionalidades práticas que tornam o controle
 
 > *  Interface moderna e intuitiva: Desenvolvida para ser fácil de usar e eficiente.
 
-> * Essas funcionalidades foram criadas para automatizar processos, minimizar erros humanos e fornecer informações cruciais para uma gestão financeira eficaz.
-
 ## 📈 Impacto Esperado
 Com o Outdated, os usuários podem alcançar maior organização financeira, evitando surpresas negativas e garantindo o progresso rumo à estabilidade econômica. Através de relatórios detalhados e alertas, o aplicativo promove decisões mais conscientes, resultando em uma administração clara e eficiente dos recursos.
 
