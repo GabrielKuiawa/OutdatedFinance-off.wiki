@@ -1,6 +1,6 @@
 # 🌟  SOBRE O OUTDATED
 ## 🛠️ Tema do Sistema
-O Outdated é um aplicativo de gestão de finanças pessoais, projetado para oferecer simplicidade, organização e controle total sobre os recursos financeiros dos usuários. Ele foi desenvolvido para resolver problemas comuns de desorganização e falta de transparência, ajudando as pessoas a tomar decisões financeiras mais inteligentes e assertivas.
+O Outdated é um aplicativo de gestão de finanças pessoais, projetado para oferecer simplicidade, organização sobre os recursos financeiros dos usuários. Ele foi desenvolvido para resolver problemas comuns de desorganização e falta de transparência, ajudando as pessoas a tomar decisões financeiras mais inteligentes e assertivas.
 
 ## ⚙️ Descrição do Sistema
 O Outdated oferece uma série de funcionalidades práticas que tornam o controle financeiro acessível e eficiente. Entre os principais recursos estão:
