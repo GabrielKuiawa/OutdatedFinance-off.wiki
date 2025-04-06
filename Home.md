@@ -5,5 +5,5 @@
 ---
 
 ### 📂 Navegação
-1. [📄 Descrição]()  
-2. [👷‍♂️ Mantenedor]()  
+1. [📄 SOBRE O OUTDATE]()  
+2. [👷‍♂️ MANTENEDOR]()  
