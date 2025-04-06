@@ -6,5 +6,5 @@
 ---
 
 ### 📂 NAVEGAÇÃO
-- 📄 SOBRE O OUTDATE  
-- 👷‍♂️ MANTENEDOR  
+- [📄 SOBRE O OUTDATED](#)
+- [👷‍♂️ MANTENEDOR](#)
