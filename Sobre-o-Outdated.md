@@ -21,10 +21,11 @@ Com o Outdated, os usuários podem alcançar maior organização financeira, evi
 ## 💻 Requisitos Técnicos
 O desenvolvimento do Outdated utiliza as seguintes tecnologias:
 
-Docker e Docker Compose
+> * MySQL
 
-React Native
+> * PHP puro
 
-PHP puro
+> * React Native
 
-MySQL
+> * Docker e Docker Compose
+
