@@ -7,4 +7,4 @@
 
 ## 📂 NAVEGAÇÃO
 ### - [📄 SOBRE O OUTDATED](https://github.com/GabrielKuiawa/Outdated/wiki/Sobre-o-Outdated)
-### - [👷‍♂️ MANTENEDOR](#)
+### - [👷‍♂️ MANTENEDOR](https://github.com/GabrielKuiawa/Outdated/wiki/Mantenedor)
