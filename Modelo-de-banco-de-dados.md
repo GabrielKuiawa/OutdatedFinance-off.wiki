@@ -1,2 +1,1 @@
-
-![Diagrama ER DBMS (notação UML) (1)](https://github.com/user-attachments/assets/d1e5807f-1caa-4be7-9e45-d9ce5994fbe9)
+![Diagrama ER DBMS (notação UML) (2)](https://github.com/user-attachments/assets/a9cbd663-9ba1-441e-b3cb-1e880ca77d61)
