@@ -6,5 +6,5 @@
 ---
 ### [🔄 DIAGRAMAS DE ATIVIDADES](https://github.com/GabrielKuiawa/Outdated/wiki/Diagramas-de-Atividades)
 ---
-### [🗄️ DIAGRAMAS DE ATIVIDADES](https://github.com/GabrielKuiawa/Outdated/wiki/Modelo-de-banco-de-dados)
+### [🗄️ MODELO DE BANCO DE DADOS](https://github.com/GabrielKuiawa/Outdated/wiki/Modelo-de-banco-de-dados)
 
