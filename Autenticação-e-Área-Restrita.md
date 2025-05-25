@@ -19,14 +19,21 @@
 
 #### Dados dos Usuários
 
-Para os dados de usuários foi criado um populate. Neste populate, são criados **4 usuários**, sendo **1 usuário padrão** e os demais como administradores.  
+Para os dados de usuários foi criado um *populate*. Neste *populate*, são criados **4 usuários**, sendo **1 usuário padrão** e os demais como administradores.  
 Para popular o banco de dados, execute o seguinte comando:
 
 ```bash
 ./run db:reset
 
-Dados de Login
-Usuário Padrão:
+Dados de Login - Usuário Padrão:
 
-Email: teste@email
-Senha: 12345
+    Email: teste@email
+
+    Senha: 12345
+
+Usuários Criados
+
+John Doe | Email: teste@email | Senha: 12345 | É Admin? Não | Foto: https://example.com/profile1.jpg
+User 1 | Email: user1@email | Senha: 12345 | É Admin? Sim | Foto: https://example.com/profile2.jpg
+User 2 | Email: user2@email | Senha: 12345 | É Admin? Sim | Foto: https://example.com/profile3.jpg
+User 3 | Email: user3@email | Senha: 12345 | É Admin? Sim | Foto: https://example.com/profile4.jpg
