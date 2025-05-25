@@ -10,10 +10,7 @@
 
 #### Pull Requests Relacionados:
 
-- **Autenticação De Usuários**  
-- **Testes de Autenticação e Outros**  
-- **Lógica de Autenticação**  
-- **Telas de Autenticação, Home e Admin**
+- **Autenticação De Usuários**  https://github.com/GabrielKuiawa/Outdated/pull/9
 
 ---
 
