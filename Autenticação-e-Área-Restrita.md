@@ -24,3 +24,9 @@ Para popular o banco de dados, execute o seguinte comando:
 
 ```bash
 ./run db:reset
+
+Dados de Login
+Usuário Padrão:
+
+Email: teste@email
+Senha: 12345
