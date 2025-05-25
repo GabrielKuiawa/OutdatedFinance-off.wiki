@@ -10,7 +10,7 @@
 
 #### Pull Requests Relacionados:
 
-- **Autenticação De Usuários**  https://github.com/GabrielKuiawa/Outdated/pull/9
+- **Autenticação De Usuários** :  https://github.com/GabrielKuiawa/Outdated/pull/9
 
 ---
 
