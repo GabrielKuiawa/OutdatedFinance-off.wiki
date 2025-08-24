@@ -1,5 +1,3 @@
-# Mantenedores
-
 ## **Alan Gabriel Dos Santos Kuiawa**  
 Aluno do curso de **Sistemas para Internet** na **UTFPR Guarapuava**  
 
