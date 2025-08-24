@@ -1,4 +1,4 @@
-# SOBRE O OUTDATED
+# SOBRE O OUTDATED FINANCE
 ## Vídeo de Apresentação
 https://www.youtube.com/watch?v=CqABxwwSXXU
 ## Tema do Sistema
