@@ -1,7 +1,7 @@
 
 # Seja bem-vindo ao Wiki do Outdated!
 
-**Outdated é o aplicativo que coloca você no comando das suas finanças! Controle e transparência na ponta dos dedos, com uma interface simples e intuitiva.** 
+**O Outdated é um aplicativo de gestão de finanças pessoais, projetado para oferecer simplicidade, organização sobre os recursos financeiros dos usuários. Ele foi desenvolvido para resolver problemas comuns de desorganização e falta de transparência, ajudando as pessoas a tomar decisões financeiras mais inteligentes e assertivas.** 
 
 ---
 
