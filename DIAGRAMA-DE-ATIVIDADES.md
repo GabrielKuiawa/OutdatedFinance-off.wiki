@@ -8,4 +8,4 @@ O diagrama representa o fluxo de convite de um usuário que já possui conta no 
 
 # ✉️ Convite de Usuário Não Cadastrado
 O diagrama apresenta o fluxo de convite para um usuário que ainda não possui conta no sistema. O usuário principal acessa a seção do grupo, insere o e-mail do convidado e o sistema envia um convite por e-mail. O convidado recebe o link, realiza o cadastro no app e, após preencher as informações necessárias, tem acesso ao convite. Ele pode aceitar ou recusar: se aceitar, é registrado no banco de dados e inserido no grupo; se recusar, o sistema informa a rejeição e o processo é encerrado.
-<img width="1543" height="332" alt="UsuarioSemConta" src="https://github.com/user-attachments/assets/d9f75ca6-24f4-4887-8d6a-42528c04bfe4" />
+![teste]"(https://github.com/user-attachments/assets/d9f75ca6-24f4-4887-8d6a-42528c04bfe4")
