@@ -7,3 +7,6 @@
 
 # metas
 ![metas](https://github.com/user-attachments/assets/d577c1f2-c899-4941-8188-f28a186d400d)
+![133961587805832919](https://github.com/user-attachments/assets/2b1f1d7d-58a9-478e-aecc-a4982d48827a)
+
+![image_3](https://github.com/user-attachments/assets/028aacb5-fe29-4112-995e-c36793776312)
