@@ -1,3 +1,5 @@
+## Video de apresentação do diagrama de atividades
+[YouTube - Explicando a Ideia do Projeto](https://www.youtube.com/watch?v=EXa8Hw6C-8g)
 # Criação de Grupo  
 O diagrama apresenta o processo de criação de um novo grupo no sistema. O usuário acessa a seção de grupos, inicia o fluxo e, após decidir se deseja ou não convidar membros, o sistema registra a criação do grupo. O processo é finalizado com o novo grupo disponível para uso.  
 
