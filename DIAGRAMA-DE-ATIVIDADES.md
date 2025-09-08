@@ -1,5 +1,6 @@
 # Criação de Grupo
 O diagrama apresenta o processo de criação de um novo grupo no sistema. O usuário acessa a seção de grupos, inicia o fluxo e, após decidir se deseja ou não convidar membros, o sistema registra a criação do grupo. O processo é finalizado com o novo grupo disponível para uso.
+
 ![edit](https://github.com/user-attachments/assets/66827d63-05dd-4d75-b16a-9c86aed2b3dd)
 
 # Convite de Usuário Cadastrado
