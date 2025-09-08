@@ -1,10 +1,15 @@
 ## **Alan Gabriel Dos Santos Kuiawa**  
 Aluno do curso de **Sistemas para Internet** na **UTFPR Guarapuava**  
 
-<img src="https://avatars.githubusercontent.com/u/97055396?v=4" alt="Alan" width="150"/>  
-
-[![GitHub](https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielKuiawa) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielkuiawa/)
+<div align="center">
+  <img src="https://avatars.githubusercontent.com/u/97055396?v=4" alt="Alan" width="150"/><br>
+  <a href="https://github.com/GabrielKuiawa">
+    <img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/gabrielkuiawa/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+</div>
 
 
 ---
