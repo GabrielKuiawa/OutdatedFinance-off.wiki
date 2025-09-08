@@ -1,6 +1,6 @@
 # 👥 Criação de Grupo
 O diagrama apresenta o processo de criação de um novo grupo no sistema. O usuário acessa a seção de grupos, inicia o fluxo e, após decidir se deseja ou não convidar membros, o sistema registra a criação do grupo. O processo é finalizado com o novo grupo disponível para uso.
-<img width="1382" height="528" alt="CriarGrupo" src="https://github.com/user-attachments/assets/66827d63-05dd-4d75-b16a-9c86aed2b3dd" />
+![edit](https://github.com/user-attachments/assets/66827d63-05dd-4d75-b16a-9c86aed2b3dd)
 
 # 📩 Convite de Usuário Cadastrado
 O diagrama representa o fluxo de convite de um usuário que já possui conta no sistema. O usuário principal acessa a seção do grupo, seleciona um membro cadastrado e o sistema envia uma notificação de convite. O convidado pode aceitar ou recusar: em caso de aceitação, ele é inserido no grupo e o sistema envia uma notificação de confirmação; caso recuse, o sistema informa a rejeição e o usuário retorna à tela principal.
