@@ -12,3 +12,4 @@ O diagrama representa o fluxo de convite de um usuário que já possui conta no 
 O diagrama apresenta o fluxo de convite para um usuário que ainda não possui conta no sistema. O usuário principal acessa a seção do grupo, insere o e-mail do convidado e o sistema envia um convite por e-mail. O convidado recebe o link, realiza o cadastro no app e, após preencher as informações necessárias, tem acesso ao convite. Ele pode aceitar ou recusar: se aceitar, é registrado no banco de dados e inserido no grupo; se recusar, o sistema informa a rejeição e o processo é encerrado.
 
 ![edit](https://github.com/user-attachments/assets/d9f75ca6-24f4-4887-8d6a-42528c04bfe4)
+![edit](https://github.com/user-attachments/assets/1de58b28-e7c1-4311-8b1f-556a5846b973)
