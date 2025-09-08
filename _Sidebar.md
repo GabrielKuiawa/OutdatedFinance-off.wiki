@@ -4,4 +4,4 @@
 ---
 ### [MANTENEDORES](https://github.com/GabrielKuiawa/Outdated/wiki/Mantenedores)
 ---
-### [DIAGRAMA DE ATIVIDADES](https://github.com/GabrielKuiawa/OutdatedFinance/wiki#---diagrama-de-atividades)
+### [DIAGRAMA DE ATIVIDADES](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/DIAGRAMA-DE-ATIVIDADES)
