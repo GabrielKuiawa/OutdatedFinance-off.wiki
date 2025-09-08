@@ -27,10 +27,10 @@ Aluna do curso de **Sistemas para Internet** na **UTFPR Guarapuava**
 ## **Caroline Ferreira dos Santos**  
 Aluna do curso de **Sistemas para Internet** na **UTFPR Guarapuava**  
 
-<img src="https://avatars.githubusercontent.com/u/150395928?v=4" alt="Caroline" width="405"/><br>
+<img src="https://avatars.githubusercontent.com/u/150395928?v=4" alt="Caroline" width="205"/><br>
 <a href="https://github.com/carolferre1ra">
-  <img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" width="200"/>
+  <img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" width="100"/>
 </a>
 <a href="https://www.linkedin.com/in/caroline-ferreira-4021b3227">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="200"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100"/>
 </a>
