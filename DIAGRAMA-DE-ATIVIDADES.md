@@ -34,7 +34,7 @@ link para ver melhor: https://github.com/user-attachments/assets/1de58b28-e7c1-4
 
 ---
 
-# Diagrama de edição de despesas  
+# Diagrama de edição de status de despesas  
 O diagrama ilustra o processo pelo qual o usuário interage com o sistema para atualizar o status de suas despesas. Evidenciando como as escolhas do usuário impactam diretamente a atualização dos status no sistema, garantindo maior controle e organização sobre as despesas.  
 
 ## Individual  
