@@ -14,6 +14,8 @@ O diagrama apresenta o fluxo de convite para um usuário que ainda não possui c
 ![edit](https://github.com/user-attachments/assets/d9f75ca6-24f4-4887-8d6a-42528c04bfe4)
 
 # Criação de nova despesa
+A criação de uma nova despesa começa quando o usuário clica na opção “Criar uma nova despesa”. Em seguida, ele define um título e o valor correspondente. Caso queira, pode trocar a tag padrão, escolhendo uma já existente ou criando uma nova, que passa a ser definida como padrão pelo sistema. Depois, o usuário decide o status da despesa: se marcado como pago, o status é atualizado imediatamente; se marcado como pendente, é necessário informar uma data de vencimento; já se for marcado como vencido, o status é alterado e a despesa entra automaticamente na lista de prioridades. O usuário ainda pode incluir uma descrição e, de forma opcional, anexar mídias relacionadas. Por fim, ao clicar em salvar, o sistema grava a despesa e direciona o usuário para a tela principal de despesas.
+
 ![edit](https://github.com/user-attachments/assets/1de58b28-e7c1-4311-8b1f-556a5846b973)
 
 
