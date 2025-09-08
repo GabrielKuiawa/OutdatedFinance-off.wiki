@@ -4,7 +4,7 @@ O diagrama apresenta o processo de criação de um novo grupo no sistema. O usu�
 
 # 📩 Convite de Usuário Cadastrado
 O diagrama representa o fluxo de convite de um usuário que já possui conta no sistema. O usuário principal acessa a seção do grupo, seleciona um membro cadastrado e o sistema envia uma notificação de convite. O convidado pode aceitar ou recusar: em caso de aceitação, ele é inserido no grupo e o sistema envia uma notificação de confirmação; caso recuse, o sistema informa a rejeição e o usuário retorna à tela principal.
-<img width="1458" height="455" alt="UsuarioComConta" src="https://github.com/user-attachments/assets/5dba0dea-3098-4e26-a5f1-9e0c4031fc78" />
+![edit](https://github.com/user-attachments/assets/5dba0dea-3098-4e26-a5f1-9e0c4031fc78)
 
 # ✉️ Convite de Usuário Não Cadastrado
 O diagrama apresenta o fluxo de convite para um usuário que ainda não possui conta no sistema. O usuário principal acessa a seção do grupo, insere o e-mail do convidado e o sistema envia um convite por e-mail. O convidado recebe o link, realiza o cadastro no app e, após preencher as informações necessárias, tem acesso ao convite. Ele pode aceitar ou recusar: se aceitar, é registrado no banco de dados e inserido no grupo; se recusar, o sistema informa a rejeição e o processo é encerrado.
