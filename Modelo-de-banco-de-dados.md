@@ -2,16 +2,16 @@
 
 ## O modelo de banco de dados será apresentado em aula.
 
-### ✅ Requisitos do Banco de Dados e Funcionalidades
+### Requisitos do Banco de Dados e Funcionalidades
 
-### 1. 🔑 Autenticação
+### 1. Autenticação
 
 Implementada pela tabela users, que contém os campos email e password.
 
 Permite o login dos usuários e o acesso às áreas restritas do sistema.
 
 
-### 2. 🛠️ CRUD
+### 2. CRUD
 
 Todas as tabelas permitem operações de criação, leitura, atualização e exclusão.
 
@@ -27,26 +27,26 @@ resources: upload e exclusão de arquivos relacionados às despesas.
 
 
 
-### 3. 🖼️ Upload de Imagem (1xN)
+### 3. Upload de Imagem (1xN)
 
 A tabela resources armazena comprovantes ou anexos.
 
 Relaciona-se 1:N com expenses (uma despesa pode ter vários arquivos).
 
 
-### 4. 🔄 Relações NxN
+### 4. Relações NxN
 
 users ↔ groups: implementada pela tabela intermediária group_users.
 
 expenses ↔ tags: implementada pela tabela intermediária expenses_tags.
 
 
-### 5. ⚡ Ajax
+### 5. Ajax
 
 O modelo permite operações que podem ser consumidas de forma assíncrona (ex.: atualizar status da despesa, filtrar por tags, carregar grupos e membros sem recarregar a página).
 
 
-### 6. 📋 Tipos de Campos
+### 6. Tipos de Campos
 
 Campos de entrada:
 
@@ -78,7 +78,7 @@ Escolha única (radio):
 Método de pagamento (payment), que só pode ter um valor selecionado
 
 
-### 🗂️ Modelagem do Banco de Dados
+###  Modelagem do Banco de Dados
 https://dbdiagram.io/d/68d09590960f6d821a1e4490
 
 
