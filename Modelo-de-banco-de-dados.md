@@ -2,4 +2,5 @@
 
 https://dbdiagram.io/d/68d09590960f6d821a1e4490
 
-[Untitled.pdf](https://github.com/user-attachments/files/22455271/Untitled.pdf)
+
+<img width="1583" height="930" alt="Untitled" src="https://github.com/user-attachments/assets/1faf3d94-0c77-4fee-a296-086285d387e8" />
