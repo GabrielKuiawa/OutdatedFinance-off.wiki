@@ -5,3 +5,6 @@
 ### [MANTENEDORES](https://github.com/GabrielKuiawa/Outdated/wiki/Mantenedores)
 ---
 ### [DIAGRAMA DE ATIVIDADES](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/DIAGRAMA-DE-ATIVIDADES)
+---
+### [MODELO DO BANCO DE DADOS]
+(https://github.com/GabrielKuiawa/OutdatedFinance/wiki/Modelo-de-banco-de-dados)
