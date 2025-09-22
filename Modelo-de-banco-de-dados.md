@@ -1,4 +1,3 @@
-## Vídeo do Modelo de banco de dados
-https://www.youtube.com/watch?v=5wccs1wMxAw
+## O modelo de banco de dados será apresentado em aula.
 
-![Diagrama ER DBMS (notação UML) (3)](https://github.com/user-attachments/assets/f728652e-cacd-46fb-9ac4-e547e09e7885)
+<img width="1431" height="775" alt="Captura de tela 2025-09-21 211513" src="https://github.com/user-attachments/assets/59322a24-d915-46d4-9dd4-c42feee837ed" />
