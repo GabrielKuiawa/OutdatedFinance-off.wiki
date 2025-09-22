@@ -81,5 +81,5 @@ Método de pagamento (payment), que só pode ter um valor selecionado
 ###  Modelagem do Banco de Dados
 https://dbdiagram.io/d/68d09590960f6d821a1e4490
 
-<img width="1568" height="930" alt="Copy of Untitled Diagram" src="https://github.com/user-attachments/assets/aed1b67a-fe88-4267-9e3e-aba949ec20d4" />
+<img alt="Copy of Untitled Diagram" src="https://github.com/user-attachments/assets/aed1b67a-fe88-4267-9e3e-aba949ec20d4" />
 
