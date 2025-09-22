@@ -2,7 +2,7 @@
 
 ## O modelo de banco de dados será apresentado em aula.
 
-✅ Requisitos do Banco de Dados e Funcionalidades
+### ✅ Requisitos do Banco de Dados e Funcionalidades
 
 1. 🔑 Autenticação
 
