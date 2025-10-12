@@ -7,4 +7,3 @@
 ### [DIAGRAMA DE ATIVIDADES](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/DIAGRAMA-DE-ATIVIDADES)
 ---
 ### [MODELO DE BANCO DE DADOS](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/Modelo-de-banco-de-dados)
----
